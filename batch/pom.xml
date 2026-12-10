@@ -72,7 +72,7 @@
     <dependency>
       <groupId>org.sonarsource.api.plugin</groupId>
       <artifactId>sonar-plugin-api</artifactId>
-      <version>14.4.0.5671</version>
+      <version>14.5.0.5698</version>
       <scope>test</scope>
     </dependency>
     <dependency>
