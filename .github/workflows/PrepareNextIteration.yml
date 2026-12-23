@@ -57,6 +57,3 @@ jobs:
         with:
           increment: ${{ inputs.increment }}
           version: ${{ inputs.version }}
-          tool-versions: |
-            java temurin-21
-            maven 3.9
