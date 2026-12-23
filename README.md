@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-[![Build Status](https://github.com/SonarSource/sonar-scanner-java-library/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/SonarSource/sonar-scanner-java-library/actions/workflows/build.yml) [![Quality Gate Status](https://next.sonarqube.com/sonarqube/api/project_badges/measure?project=org.sonarsource.scanner.lib%3Asonar-scanner-java-library-parent&metric=alert_status&token=5402ff8aea6466f2c1de75ce30617a365a8d3f8e)](https://next.sonarqube.com/sonarqube/dashboard?id=org.sonarsource.scanner.lib%3Asonar-scanner-java-library-parent)
+[![Build Status](https://github.com/SonarSource/sonar-scanner-java-library/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/SonarSource/sonar-scanner-java-library/actions/workflows/build.yml)
 
 <!-- sonar-marketing:start -->
 <!-- Marketing maintains this section. For wording changes, consult the relevant Product Marketing Manager (PMM). Repository CODEOWNERS review accuracy and merge changes. -->
